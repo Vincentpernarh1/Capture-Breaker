@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api_captcha:
+    build: .
+    ports:
+      - "8030:5000"
+    volumes:
+      - .:/usr/src/app
+    environment:
+      - FLASK_ENV=development
